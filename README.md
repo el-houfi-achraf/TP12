@@ -1,5 +1,9 @@
 # Projet SOAP avec Apache CXF - Lab Complet
 
+<img width="1896" height="1068" alt="image" src="https://github.com/user-attachments/assets/148ffce2-c325-4dbb-bcbf-1c253964b3c7" />
+
+<img width="1892" height="990" alt="image" src="https://github.com/user-attachments/assets/4d0ef3e3-8748-43f8-84c9-9577c3237919" />
+
 ## 📋 Description
 Ce projet illustre la création d'un service SOAP avec Apache CXF, incluant :
 - Service SOAP JAX-WS code-first
